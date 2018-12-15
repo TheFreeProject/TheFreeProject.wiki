@@ -9,4 +9,29 @@
 An independent and safe place to get free things. Everyone can do that.
 
 **¿ɹǝʇuǝ oʇ ʍoɥ?**
-Use the auth code. 
+˙ǝpoɔ ɥʇnɐ ǝɥʇ ǝsn ɯoɔ˙ןıɐɯb@ʇɔǝظ0ɹd33ɹɟ3ɥʇ ןıɐɯ-ǝ suoıʇsǝnb ɹǝɥʇnɟ ɹoɟ
+
+
+**Can I upload a file?**
+
+We're sorry, but we don't accept any files from our users for security reasons. We want our site to be virus-free.
+
+
+**Can I request a file?**
+
+Yes, use the "Request" page.
+
+
+**Is that legal?**
+
+We do not host the files, so it should. However, if you like a product, please support the developers and buy it.
+
+
+**Should I use a vpn?**
+
+It's your decision. Nothing should happen, but we allow any vpn use.
+
+
+**Th3Fr33Pr0j3ct website is offline**
+
+If our website is offline (http://thefreeproject.ga/, thefreeproject.ga, www.thefreeproject.ga/) you can let us know at th3fr33pr0j3ct@gmail.com.
