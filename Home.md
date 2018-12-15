@@ -35,3 +35,8 @@ It's your decision. Nothing should happen, but we allow any vpn use.
 **Th3Fr33Pr0j3ct website is offline**
 
 If our website is offline (http://thefreeproject.ga/, thefreeproject.ga, www.thefreeproject.ga/) you can let us know at th3fr33pr0j3ct@gmail.com.
+
+
+**Are there more sites?**
+
+The actual website is http://thefreeproject.ga/, thefreeproject.ga or www.thefreeproject.ga/ and its subdomains.
