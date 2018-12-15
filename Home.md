@@ -3,7 +3,7 @@
 ***
 
 # Welcome to the Th3Fr33Pr0j3ct wiki!
-_**The current website is [thefreeproject.ga](thefreeproject.ga). It should be online. Always check this page.**_
+_**The current website is [http://thefreeproject.ga/](http://thefreeproject.ga/). It should be online. Always check this page.**_
 
 ***
 
