@@ -3,6 +3,9 @@
 ***
 
 # Welcome to the Th3Fr33Pr0j3ct wiki!
+_**The current website is [thefreeproject.ga](thefreeproject.ga). It should be online. Always check this page.**_
+
+***
 
 **What's Th3Fr33Pr0j3ct?**
 
@@ -39,4 +42,4 @@ If our website is offline (http://thefreeproject.ga/, thefreeproject.ga, www.the
 
 **Are there more sites?**
 
-The actual website is http://thefreeproject.ga/, thefreeproject.ga or www.thefreeproject.ga/ and its subdomains.
+The actual website is http://thefreeproject.ga/, thefreeproject.ga or www.thefreeproject.ga/ and its subdomains. This may change later, so check back here if they don't work. Always check this page before downloading anything, in order to make sure you're on the right website.
